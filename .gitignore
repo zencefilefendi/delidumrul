@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.swp
+.DS_Store
+.venv/
+.env
+# Tarama ciktilari
+*.report.json
+*.report.html
+*.report.csv
+sources_dump/
